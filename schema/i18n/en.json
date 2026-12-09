@@ -1,0 +1,6 @@
+{
+  "plugin.gyro-dns.name": "Gyro",
+  "plugin.gyro-dns.description": "ACME DNS-01 via Gyro.",
+  "plugin.gyro-dns.access.token": "API token",
+  "plugin.gyro-dns.config.httpTimeout": "API request timeout in seconds"
+}

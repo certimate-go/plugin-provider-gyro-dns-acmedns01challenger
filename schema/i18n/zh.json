@@ -1,0 +1,6 @@
+{
+  "plugin.gyro-dns.name": "Gyro",
+  "plugin.gyro-dns.description": "通过 Gyro 完成 ACME DNS-01 验证。",
+  "plugin.gyro-dns.access.token": "令牌",
+  "plugin.gyro-dns.config.httpTimeout": "HTTP 超时"
+}
